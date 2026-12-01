@@ -119,10 +119,14 @@
 {"cidr":"43.240.12.0/22","sblid":"SBL693192","rir":"apnic"}
 {"cidr":"43.248.40.0/22","sblid":"SBL287975","rir":"apnic"}
 {"cidr":"43.249.92.0/22","sblid":"SBL655250","rir":"apnic"}
+{"cidr":"43.254.13.0/24","sblid":"SBL701586","rir":null}
+{"cidr":"43.254.15.0/24","sblid":"SBL701587","rir":null}
 {"cidr":"45.3.62.0/24","sblid":"SBL692224","rir":"ripencc"}
 {"cidr":"45.9.168.0/24","sblid":"SBL655464","rir":"ripencc"}
 {"cidr":"45.11.76.0/22","sblid":"SBL695649","rir":"ripencc"}
+{"cidr":"45.11.197.0/24","sblid":"SBL701585","rir":null}
 {"cidr":"45.13.37.0/24","sblid":"SBL682859","rir":"ripencc"}
+{"cidr":"45.13.44.0/22","sblid":"SBL701584","rir":null}
 {"cidr":"45.13.213.0/24","sblid":"SBL682860","rir":"ripencc"}
 {"cidr":"45.15.21.0/24","sblid":"SBL689965","rir":"ripencc"}
 {"cidr":"45.42.80.0/20","sblid":"SBL696146","rir":"arin"}
@@ -156,6 +160,7 @@
 {"cidr":"45.93.20.0/24","sblid":"SBL690072","rir":"ripencc"}
 {"cidr":"45.94.31.0/24","sblid":"SBL696372","rir":"ripencc"}
 {"cidr":"45.95.82.0/24","sblid":"SBL692989","rir":"ripencc"}
+{"cidr":"45.95.84.0/22","sblid":"SBL701583","rir":null}
 {"cidr":"45.113.4.0/22","sblid":"SBL265059","rir":"apnic"}
 {"cidr":"45.114.184.0/22","sblid":"SBL265063","rir":"apnic"}
 {"cidr":"45.114.200.0/22","sblid":"SBL679559","rir":"apnic"}
@@ -204,6 +209,7 @@
 {"cidr":"45.197.178.0/24","sblid":"SBL697072","rir":"afrinic"}
 {"cidr":"45.197.179.0/24","sblid":"SBL697074","rir":"afrinic"}
 {"cidr":"45.198.224.0/24","sblid":"SBL701300","rir":"afrinic"}
+{"cidr":"45.221.67.0/24","sblid":"SBL701571","rir":null}
 {"cidr":"45.221.116.0/22","sblid":"SBL698397","rir":"afrinic"}
 {"cidr":"45.230.66.0/24","sblid":"SBL681084","rir":"lacnic"}
 {"cidr":"45.248.88.0/22","sblid":"SBL677713","rir":"apnic"}
@@ -230,10 +236,11 @@
 {"cidr":"62.60.134.0/24","sblid":"SBL700391","rir":"ripencc"}
 {"cidr":"62.60.135.0/24","sblid":"SBL689243","rir":"ripencc"}
 {"cidr":"62.60.188.0/22","sblid":"SBL657458","rir":"ripencc"}
-{"cidr":"62.60.226.0/24","sblid":"SBL697779","rir":"ripencc"}
 {"cidr":"62.60.226.0/24","sblid":"SBL671779","rir":"ripencc"}
+{"cidr":"62.60.226.0/24","sblid":"SBL697779","rir":"ripencc"}
 {"cidr":"62.204.41.0/24","sblid":"SBL690073","rir":"ripencc"}
 {"cidr":"63.80.8.0/22","sblid":"SBL623896","rir":"arin"}
+{"cidr":"63.246.160.0/19","sblid":"SBL701582","rir":null}
 {"cidr":"64.15.0.0/20","sblid":"SBL530365","rir":"arin"}
 {"cidr":"64.69.97.0/24","sblid":"SBL700931","rir":"arin"}
 {"cidr":"64.69.98.0/24","sblid":"SBL700932","rir":"arin"}
@@ -299,7 +306,7 @@
 {"cidr":"81.30.107.0/24","sblid":"SBL677595","rir":"ripencc"}
 {"cidr":"81.94.150.0/24","sblid":"SBL639765","rir":"ripencc"}
 {"cidr":"81.94.159.0/24","sblid":"SBL639846","rir":"ripencc"}
-{"cidr":"81.199.26.0/24","sblid":"SBL701560","rir":null}
+{"cidr":"81.199.26.0/24","sblid":"SBL701560","rir":"ripencc"}
 {"cidr":"82.135.156.0/23","sblid":"SBL619774","rir":"ripencc"}
 {"cidr":"82.135.228.0/22","sblid":"SBL496439","rir":"ripencc"}
 {"cidr":"82.152.234.0/24","sblid":"SBL700948","rir":"ripencc"}
@@ -473,7 +480,9 @@
 {"cidr":"101.203.128.0/19","sblid":"SBL257142","rir":"apnic"}
 {"cidr":"102.129.152.0/24","sblid":"SBL696940","rir":"afrinic"}
 {"cidr":"102.134.32.0/19","sblid":"SBL695367","rir":"afrinic"}
+{"cidr":"102.135.10.0/24","sblid":"SBL701594","rir":null}
 {"cidr":"102.135.106.0/24","sblid":"SBL700252","rir":"afrinic"}
+{"cidr":"102.135.110.0/24","sblid":"SBL701570","rir":null}
 {"cidr":"102.220.112.0/22","sblid":"SBL680504","rir":"afrinic"}
 {"cidr":"102.220.160.0/22","sblid":"SBL697582","rir":"afrinic"}
 {"cidr":"103.1.43.0/24","sblid":"SBL654731","rir":"apnic"}
@@ -642,6 +651,8 @@
 {"cidr":"112.143.0.0/19","sblid":"SBL675595","rir":"apnic"}
 {"cidr":"112.213.96.0/19","sblid":"SBL668365","rir":"apnic"}
 {"cidr":"113.203.208.0/20","sblid":"SBL669279","rir":"apnic"}
+{"cidr":"113.203.254.0/24","sblid":"SBL701588","rir":null}
+{"cidr":"113.203.255.0/24","sblid":"SBL701589","rir":null}
 {"cidr":"113.212.128.0/19","sblid":"SBL78429","rir":"apnic"}
 {"cidr":"113.213.128.0/18","sblid":"SBL682168","rir":"apnic"}
 {"cidr":"114.134.28.0/22","sblid":"SBL395345","rir":"apnic"}
@@ -766,6 +777,7 @@
 {"cidr":"147.45.47.0/24","sblid":"SBL647085","rir":"ripencc"}
 {"cidr":"147.45.124.0/23","sblid":"SBL654216","rir":"ripencc"}
 {"cidr":"147.78.224.0/22","sblid":"SBL463008","rir":"ripencc"}
+{"cidr":"147.90.107.0/24","sblid":"SBL701574","rir":null}
 {"cidr":"147.90.182.0/24","sblid":"SBL700378","rir":"ripencc"}
 {"cidr":"147.90.214.0/24","sblid":"SBL700964","rir":"ripencc"}
 {"cidr":"147.90.219.0/24","sblid":"SBL700930","rir":"ripencc"}
@@ -775,14 +787,17 @@
 {"cidr":"148.185.0.0/16","sblid":"SBL272522","rir":"ripencc"}
 {"cidr":"148.248.0.0/16","sblid":"SBL84763","rir":"lacnic"}
 {"cidr":"149.18.83.0/24","sblid":"SBL690005","rir":"arin"}
+{"cidr":"149.245.192.0/21","sblid":"SBL701572","rir":null}
 {"cidr":"150.10.0.0/16","sblid":"SBL222568","rir":"apnic"}
 {"cidr":"150.22.128.0/17","sblid":"SBL235649","rir":"apnic"}
 {"cidr":"150.25.0.0/16","sblid":"SBL268451","rir":"apnic"}
 {"cidr":"150.40.98.0/24","sblid":"SBL701171","rir":"ripencc"}
 {"cidr":"150.129.212.0/22","sblid":"SBL277063","rir":"apnic"}
 {"cidr":"150.242.120.0/22","sblid":"SBL277066","rir":"apnic"}
+{"cidr":"150.251.227.0/24","sblid":"SBL701590","rir":null}
 {"cidr":"151.131.0.0/16","sblid":"SBL691992","rir":"arin"}
 {"cidr":"151.243.11.0/24","sblid":"SBL701301","rir":"ripencc"}
+{"cidr":"151.247.207.0/24","sblid":"SBL701591","rir":null}
 {"cidr":"152.109.0.0/16","sblid":"SBL307830","rir":"afrinic"}
 {"cidr":"153.14.0.0/16","sblid":"SBL220726","rir":"arin"}
 {"cidr":"153.51.160.0/22","sblid":"SBL693984","rir":"ripencc"}
@@ -864,6 +879,7 @@
 {"cidr":"167.253.48.0/22","sblid":"SBL699892","rir":"arin"}
 {"cidr":"168.0.212.0/22","sblid":"SBL286078","rir":"lacnic"}
 {"cidr":"168.64.0.0/16","sblid":"SBL287441","rir":"arin"}
+{"cidr":"168.76.0.0/16","sblid":"SBL496060","rir":"afrinic"}
 {"cidr":"168.80.0.0/15","sblid":"SBL458208","rir":"afrinic"}
 {"cidr":"168.151.4.0/23","sblid":"SBL430375","rir":"arin"}
 {"cidr":"168.151.21.0/24","sblid":"SBL536567","rir":"ripencc"}
@@ -1002,6 +1018,7 @@
 {"cidr":"185.215.132.0/22","sblid":"SBL448554","rir":"ripencc"}
 {"cidr":"185.215.247.0/24","sblid":"SBL680980","rir":"ripencc"}
 {"cidr":"185.218.16.0/24","sblid":"SBL696770","rir":"ripencc"}
+{"cidr":"185.224.2.0/24","sblid":"SBL701611","rir":null}
 {"cidr":"185.232.45.0/24","sblid":"SBL618810","rir":"ripencc"}
 {"cidr":"185.235.167.0/24","sblid":"SBL700883","rir":"ripencc"}
 {"cidr":"185.237.104.0/24","sblid":"SBL675590","rir":"ripencc"}
@@ -1084,6 +1101,7 @@
 {"cidr":"192.132.100.0/24","sblid":"SBL613557","rir":"arin"}
 {"cidr":"192.133.3.0/24","sblid":"SBL221771","rir":"arin"}
 {"cidr":"192.139.74.0/24","sblid":"SBL676714","rir":"arin"}
+{"cidr":"192.139.78.0/24","sblid":"SBL701580","rir":null}
 {"cidr":"192.147.254.0/24","sblid":"SBL676715","rir":"arin"}
 {"cidr":"192.150.239.0/24","sblid":"SBL676716","rir":"arin"}
 {"cidr":"192.152.194.0/24","sblid":"SBL221768","rir":"arin"}
@@ -1228,6 +1246,7 @@
 {"cidr":"198.135.237.0/24","sblid":"SBL693930","rir":"arin"}
 {"cidr":"198.136.189.0/24","sblid":"SBL700022","rir":"arin"}
 {"cidr":"198.137.160.0/24","sblid":"SBL693929","rir":"arin"}
+{"cidr":"198.140.16.0/21","sblid":"SBL701579","rir":null}
 {"cidr":"198.140.157.0/24","sblid":"SBL676722","rir":"arin"}
 {"cidr":"198.148.212.0/24","sblid":"SBL221776","rir":"arin"}
 {"cidr":"198.151.16.0/20","sblid":"SBL244694","rir":"arin"}
@@ -1366,6 +1385,7 @@
 {"cidr":"199.233.96.0/24","sblid":"SBL210099","rir":"arin"}
 {"cidr":"199.241.0.0/21","sblid":"SBL521778","rir":"arin"}
 {"cidr":"199.245.138.0/24","sblid":"SBL9923","rir":"arin"}
+{"cidr":"199.245.176.0/24","sblid":"SBL701609","rir":null}
 {"cidr":"199.246.215.0/24","sblid":"SBL103499","rir":"arin"}
 {"cidr":"199.248.32.0/20","sblid":"SBL693912","rir":"arin"}
 {"cidr":"199.248.48.0/21","sblid":"SBL693910","rir":"arin"}
@@ -1416,6 +1436,7 @@
 {"cidr":"202.183.0.0/19","sblid":"SBL221385","rir":"apnic"}
 {"cidr":"202.189.80.0/20","sblid":"SBL270956","rir":"apnic"}
 {"cidr":"203.9.0.0/19","sblid":"SBL221390","rir":"apnic"}
+{"cidr":"203.18.156.0/23","sblid":"SBL701577","rir":null}
 {"cidr":"203.26.150.0/24","sblid":"SBL693520","rir":"apnic"}
 {"cidr":"203.91.73.0/24","sblid":"SBL654190","rir":"apnic"}
 {"cidr":"203.128.0.0/23","sblid":"SBL694815","rir":"apnic"}
@@ -1725,4 +1746,4 @@
 {"cidr":"223.155.16.0/24","sblid":"SBL656595","rir":"apnic"}
 {"cidr":"223.169.0.0/16","sblid":"SBL208009","rir":"apnic"}
 {"cidr":"223.254.0.0/16","sblid":"SBL212803","rir":"apnic"}
-{"type":"metadata","timestamp":1796097404,"size":105313,"records":1727,"copyright":"(c) 2026 The Spamhaus Project SLU","terms":"https://www.spamhaus.org/drop/terms/"}
+{"type":"metadata","timestamp":1796126204,"size":106537,"records":1748,"copyright":"(c) 2026 The Spamhaus Project SLU","terms":"https://www.spamhaus.org/drop/terms/"}
