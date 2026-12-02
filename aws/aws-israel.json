@@ -455,6 +455,12 @@
   "network_border_group": "il-central-1"
 }
 {
+  "ip_prefix": "18.96.161.128/25",
+  "region": "il-central-1",
+  "service": "CODEBUILD",
+  "network_border_group": "il-central-1"
+}
+{
   "ip_prefix": "51.16.103.16/28",
   "region": "il-central-1",
   "service": "CODEBUILD",

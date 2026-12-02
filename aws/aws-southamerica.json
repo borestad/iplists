@@ -1763,6 +1763,12 @@
   "network_border_group": "sa-east-1"
 }
 {
+  "ip_prefix": "3.44.196.128/25",
+  "region": "sa-east-1",
+  "service": "CODEBUILD",
+  "network_border_group": "sa-east-1"
+}
+{
   "ip_prefix": "15.228.129.0/24",
   "region": "sa-east-1",
   "service": "API_GATEWAY",
