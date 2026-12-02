@@ -10019,6 +10019,12 @@
   "network_border_group": "us-west-1"
 }
 {
+  "ip_prefix": "103.14.4.0/23",
+  "region": "us-east-2",
+  "service": "AMAZON",
+  "network_border_group": "us-east-2"
+}
+{
   "ip_prefix": "150.222.15.127/32",
   "region": "us-east-1",
   "service": "AMAZON",
@@ -17645,6 +17651,12 @@
   "network_border_group": "us-west-2"
 }
 {
+  "ip_prefix": "103.14.4.0/23",
+  "region": "us-east-2",
+  "service": "EC2",
+  "network_border_group": "us-east-2"
+}
+{
   "ip_prefix": "198.41.100.0/24",
   "region": "us-east-1",
   "service": "EC2",
@@ -18666,6 +18678,12 @@
 }
 {
   "ip_prefix": "3.143.206.104/29",
+  "region": "us-east-2",
+  "service": "CODEBUILD",
+  "network_border_group": "us-east-2"
+}
+{
+  "ip_prefix": "3.43.80.0/25",
   "region": "us-east-2",
   "service": "CODEBUILD",
   "network_border_group": "us-east-2"
@@ -20898,6 +20916,18 @@
 }
 {
   "ip_prefix": "32.202.228.0/22",
+  "region": "us-east-1",
+  "service": "EFS",
+  "network_border_group": "us-east-1"
+}
+{
+  "ip_prefix": "32.202.232.0/23",
+  "region": "us-east-1",
+  "service": "EFS",
+  "network_border_group": "us-east-1"
+}
+{
+  "ip_prefix": "32.202.234.0/23",
   "region": "us-east-1",
   "service": "EFS",
   "network_border_group": "us-east-1"
