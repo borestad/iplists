@@ -59,6 +59,12 @@
   "network_border_group": "sa-east-1"
 }
 {
+  "ip_prefix": "3.45.144.0/20",
+  "region": "sa-west-1",
+  "service": "AMAZON",
+  "network_border_group": "sa-west-1"
+}
+{
   "ip_prefix": "99.77.149.0/24",
   "region": "sa-east-1",
   "service": "AMAZON",
@@ -1341,6 +1347,12 @@
   "region": "sa-east-1",
   "service": "EC2",
   "network_border_group": "sa-east-1"
+}
+{
+  "ip_prefix": "3.45.144.0/20",
+  "region": "sa-west-1",
+  "service": "EC2",
+  "network_border_group": "sa-west-1"
 }
 {
   "ip_prefix": "99.77.149.0/24",
