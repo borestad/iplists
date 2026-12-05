@@ -41,6 +41,7 @@
 {"cidr":"23.147.156.0/24","sblid":"SBL689967","rir":"arin"}
 {"cidr":"23.147.164.0/24","sblid":"SBL689968","rir":"arin"}
 {"cidr":"23.148.144.0/24","sblid":"SBL680469","rir":"arin"}
+{"cidr":"23.148.146.0/24","sblid":"SBL681855","rir":"arin"}
 {"cidr":"23.164.152.0/24","sblid":"SBL680302","rir":"arin"}
 {"cidr":"23.164.153.0/24","sblid":"SBL680303","rir":"arin"}
 {"cidr":"23.172.112.0/24","sblid":"SBL655002","rir":"arin"}
@@ -237,8 +238,8 @@
 {"cidr":"62.60.134.0/24","sblid":"SBL700391","rir":"ripencc"}
 {"cidr":"62.60.135.0/24","sblid":"SBL689243","rir":"ripencc"}
 {"cidr":"62.60.188.0/22","sblid":"SBL657458","rir":"ripencc"}
-{"cidr":"62.60.226.0/24","sblid":"SBL671779","rir":"ripencc"}
 {"cidr":"62.60.226.0/24","sblid":"SBL697779","rir":"ripencc"}
+{"cidr":"62.60.226.0/24","sblid":"SBL671779","rir":"ripencc"}
 {"cidr":"62.204.41.0/24","sblid":"SBL690073","rir":"ripencc"}
 {"cidr":"62.233.51.0/24","sblid":"SBL701608","rir":"ripencc"}
 {"cidr":"63.80.8.0/22","sblid":"SBL623896","rir":"arin"}
@@ -1139,7 +1140,7 @@
 {"cidr":"192.251.231.0/24","sblid":"SBL419281","rir":"arin"}
 {"cidr":"192.252.16.0/20","sblid":"SBL502925","rir":"arin"}
 {"cidr":"192.252.176.0/20","sblid":"SBL655316","rir":"arin"}
-{"cidr":"192.253.224.0/20","sblid":"SBL701678","rir":null}
+{"cidr":"192.253.224.0/20","sblid":"SBL701678","rir":"arin"}
 {"cidr":"192.253.240.0/20","sblid":"SBL688701","rir":"arin"}
 {"cidr":"192.253.248.0/24","sblid":"SBL692904","rir":"arin"}
 {"cidr":"192.253.254.0/24","sblid":"SBL700860","rir":"arin"}
@@ -1176,7 +1177,7 @@
 {"cidr":"194.85.250.0/24","sblid":"SBL689982","rir":"ripencc"}
 {"cidr":"194.102.227.0/24","sblid":"SBL690000","rir":"ripencc"}
 {"cidr":"194.116.236.0/24","sblid":"SBL701048","rir":"ripencc"}
-{"cidr":"194.156.79.0/24","sblid":"SBL701679","rir":null}
+{"cidr":"194.156.79.0/24","sblid":"SBL701679","rir":"ripencc"}
 {"cidr":"194.180.64.0/20","sblid":"SBL679673","rir":"ripencc"}
 {"cidr":"195.24.237.0/24","sblid":"SBL694574","rir":"ripencc"}
 {"cidr":"195.96.32.0/19","sblid":"SBL679674","rir":"ripencc"}
@@ -1756,4 +1757,4 @@
 {"cidr":"223.155.16.0/24","sblid":"SBL656595","rir":"apnic"}
 {"cidr":"223.169.0.0/16","sblid":"SBL208009","rir":"apnic"}
 {"cidr":"223.254.0.0/16","sblid":"SBL212803","rir":"apnic"}
-{"type":"metadata","timestamp":1796398004,"size":107234,"records":1758,"copyright":"(c) 2026 The Spamhaus Project SLU","terms":"https://www.spamhaus.org/drop/terms/"}
+{"type":"metadata","timestamp":1796493404,"size":107301,"records":1759,"copyright":"(c) 2026 The Spamhaus Project SLU","terms":"https://www.spamhaus.org/drop/terms/"}
