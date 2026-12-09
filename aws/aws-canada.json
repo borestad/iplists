@@ -8435,6 +8435,12 @@
   "network_border_group": "us-east-1"
 }
 {
+  "ip_prefix": "40.163.8.0/24",
+  "region": "us-east-1",
+  "service": "AMAZON",
+  "network_border_group": "us-east-1-nyc-2"
+}
+{
   "ip_prefix": "52.93.92.0/24",
   "region": "us-west-1",
   "service": "AMAZON",
@@ -17091,6 +17097,12 @@
   "region": "us-east-1",
   "service": "EC2",
   "network_border_group": "us-east-1"
+}
+{
+  "ip_prefix": "40.163.8.0/24",
+  "region": "us-east-1",
+  "service": "EC2",
+  "network_border_group": "us-east-1-nyc-2"
 }
 {
   "ip_prefix": "54.92.128.0/17",
