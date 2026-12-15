@@ -65,7 +65,6 @@
 {"cidr":"27.146.0.0/16","sblid":"SBL326434","rir":"apnic"}
 {"cidr":"31.40.204.0/24","sblid":"SBL701049","rir":"ripencc"}
 {"cidr":"31.43.185.0/24","sblid":"SBL699431","rir":"ripencc"}
-{"cidr":"31.56.19.0/24","sblid":"SBL700257","rir":"ripencc"}
 {"cidr":"31.56.52.0/23","sblid":"SBL699585","rir":"ripencc"}
 {"cidr":"31.57.184.0/24","sblid":"SBL694577","rir":"ripencc"}
 {"cidr":"31.57.185.0/24","sblid":"SBL700870","rir":"ripencc"}
@@ -238,8 +237,8 @@
 {"cidr":"62.60.134.0/24","sblid":"SBL700391","rir":"ripencc"}
 {"cidr":"62.60.135.0/24","sblid":"SBL689243","rir":"ripencc"}
 {"cidr":"62.60.188.0/22","sblid":"SBL657458","rir":"ripencc"}
-{"cidr":"62.60.226.0/24","sblid":"SBL697779","rir":"ripencc"}
 {"cidr":"62.60.226.0/24","sblid":"SBL671779","rir":"ripencc"}
+{"cidr":"62.60.226.0/24","sblid":"SBL697779","rir":"ripencc"}
 {"cidr":"62.204.41.0/24","sblid":"SBL690073","rir":"ripencc"}
 {"cidr":"62.233.51.0/24","sblid":"SBL701608","rir":"ripencc"}
 {"cidr":"63.80.8.0/22","sblid":"SBL623896","rir":"arin"}
@@ -904,7 +903,6 @@
 {"cidr":"168.151.145.0/24","sblid":"SBL477412","rir":"arin"}
 {"cidr":"168.151.146.0/23","sblid":"SBL477413","rir":"arin"}
 {"cidr":"168.151.148.0/22","sblid":"SBL477410","rir":"arin"}
-{"cidr":"168.151.152.0/22","sblid":"SBL477411","rir":"arin"}
 {"cidr":"168.151.157.0/24","sblid":"SBL477416","rir":"arin"}
 {"cidr":"168.151.158.0/23","sblid":"SBL477415","rir":"arin"}
 {"cidr":"168.151.160.0/20","sblid":"SBL477417","rir":"arin"}
@@ -1754,4 +1752,4 @@
 {"cidr":"223.155.16.0/24","sblid":"SBL656595","rir":"apnic"}
 {"cidr":"223.169.0.0/16","sblid":"SBL208009","rir":"apnic"}
 {"cidr":"223.254.0.0/16","sblid":"SBL212803","rir":"apnic"}
-{"type":"metadata","timestamp":1797312404,"size":107118,"records":1756,"copyright":"(c) 2026 The Spamhaus Project SLU","terms":"https://www.spamhaus.org/drop/terms/"}
+{"type":"metadata","timestamp":1797335804,"size":106996,"records":1754,"copyright":"(c) 2026 The Spamhaus Project SLU","terms":"https://www.spamhaus.org/drop/terms/"}
