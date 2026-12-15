@@ -1667,6 +1667,12 @@
   "network_border_group": "eu-north-1"
 }
 {
+  "ip_prefix": "3.33.3.0/24",
+  "region": "eu-central-1",
+  "service": "AMAZON",
+  "network_border_group": "eu-central-1"
+}
+{
   "ip_prefix": "15.230.15.30/32",
   "region": "eu-central-1",
   "service": "AMAZON",
