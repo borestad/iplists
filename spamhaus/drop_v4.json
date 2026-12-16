@@ -173,6 +173,7 @@
 {"cidr":"45.125.12.0/22","sblid":"SBL692280","rir":"apnic"}
 {"cidr":"45.125.32.0/22","sblid":"SBL692453","rir":"apnic"}
 {"cidr":"45.125.33.0/24","sblid":"SBL687352","rir":"apnic"}
+{"cidr":"45.125.65.0/24","sblid":"SBL701760","rir":null}
 {"cidr":"45.125.66.0/24","sblid":"SBL625544","rir":"apnic"}
 {"cidr":"45.129.187.0/24","sblid":"SBL692448","rir":"ripencc"}
 {"cidr":"45.133.73.0/24","sblid":"SBL692432","rir":"ripencc"}
@@ -212,6 +213,7 @@
 {"cidr":"45.198.224.0/24","sblid":"SBL701300","rir":"afrinic"}
 {"cidr":"45.221.67.0/24","sblid":"SBL701571","rir":"afrinic"}
 {"cidr":"45.221.116.0/22","sblid":"SBL698397","rir":"afrinic"}
+{"cidr":"45.225.135.0/24","sblid":"SBL701273","rir":"lacnic"}
 {"cidr":"45.230.66.0/24","sblid":"SBL681084","rir":"lacnic"}
 {"cidr":"45.248.88.0/22","sblid":"SBL677713","rir":"apnic"}
 {"cidr":"46.29.26.0/24","sblid":"SBL701057","rir":"ripencc"}
@@ -237,8 +239,8 @@
 {"cidr":"62.60.134.0/24","sblid":"SBL700391","rir":"ripencc"}
 {"cidr":"62.60.135.0/24","sblid":"SBL689243","rir":"ripencc"}
 {"cidr":"62.60.188.0/22","sblid":"SBL657458","rir":"ripencc"}
-{"cidr":"62.60.226.0/24","sblid":"SBL671779","rir":"ripencc"}
 {"cidr":"62.60.226.0/24","sblid":"SBL697779","rir":"ripencc"}
+{"cidr":"62.60.226.0/24","sblid":"SBL671779","rir":"ripencc"}
 {"cidr":"62.204.41.0/24","sblid":"SBL690073","rir":"ripencc"}
 {"cidr":"62.233.51.0/24","sblid":"SBL701608","rir":"ripencc"}
 {"cidr":"63.80.8.0/22","sblid":"SBL623896","rir":"arin"}
@@ -750,6 +752,7 @@
 {"cidr":"138.125.0.0/16","sblid":"SBL312494","rir":"arin"}
 {"cidr":"138.219.172.0/22","sblid":"SBL286074","rir":"lacnic"}
 {"cidr":"138.226.236.0/23","sblid":"SBL693164","rir":"ripencc"}
+{"cidr":"138.226.239.0/24","sblid":"SBL701762","rir":null}
 {"cidr":"138.241.0.0/16","sblid":"SBL386948","rir":"arin"}
 {"cidr":"139.183.192.0/18","sblid":"SBL675599","rir":"apnic"}
 {"cidr":"140.82.64.0/19","sblid":"SBL502921","rir":"arin"}
@@ -807,7 +810,6 @@
 {"cidr":"153.51.160.0/22","sblid":"SBL693984","rir":"ripencc"}
 {"cidr":"153.93.0.0/16","sblid":"SBL268208","rir":"ripencc"}
 {"cidr":"154.23.189.0/24","sblid":"SBL699775","rir":"arin"}
-{"cidr":"154.81.166.0/24","sblid":"SBL701277","rir":"afrinic"}
 {"cidr":"154.85.48.0/21","sblid":"SBL639393","rir":"afrinic"}
 {"cidr":"154.209.190.0/24","sblid":"SBL637315","rir":"afrinic"}
 {"cidr":"154.211.12.0/24","sblid":"SBL636079","rir":"afrinic"}
@@ -825,7 +827,6 @@
 {"cidr":"155.249.0.0/16","sblid":"SBL257915","rir":"ripencc"}
 {"cidr":"156.234.43.0/24","sblid":"SBL699312","rir":"afrinic"}
 {"cidr":"156.247.40.0/24","sblid":"SBL699315","rir":"afrinic"}
-{"cidr":"156.247.54.0/24","sblid":"SBL698412","rir":"afrinic"}
 {"cidr":"157.20.182.0/23","sblid":"SBL655831","rir":"apnic"}
 {"cidr":"157.115.0.0/16","sblid":"SBL268212","rir":"apnic"}
 {"cidr":"157.119.64.0/22","sblid":"SBL395347","rir":"apnic"}
@@ -875,7 +876,6 @@
 {"cidr":"167.31.0.0/16","sblid":"SBL697060","rir":"arin"}
 {"cidr":"167.74.0.0/18","sblid":"SBL178647","rir":"arin"}
 {"cidr":"167.87.0.0/16","sblid":"SBL701163","rir":"ripencc"}
-{"cidr":"167.148.201.0/24","sblid":"SBL700504","rir":"ripencc"}
 {"cidr":"167.158.0.0/16","sblid":"SBL325621","rir":"arin"}
 {"cidr":"167.185.0.0/16","sblid":"SBL293152","rir":"arin"}
 {"cidr":"167.224.48.0/21","sblid":"SBL502895","rir":"arin"}
@@ -1023,7 +1023,6 @@
 {"cidr":"185.218.16.0/24","sblid":"SBL696770","rir":"ripencc"}
 {"cidr":"185.224.2.0/24","sblid":"SBL701611","rir":"ripencc"}
 {"cidr":"185.232.45.0/24","sblid":"SBL618810","rir":"ripencc"}
-{"cidr":"185.235.167.0/24","sblid":"SBL700883","rir":"ripencc"}
 {"cidr":"185.237.104.0/24","sblid":"SBL675590","rir":"ripencc"}
 {"cidr":"185.238.176.0/22","sblid":"SBL463012","rir":"ripencc"}
 {"cidr":"185.239.44.0/22","sblid":"SBL641968","rir":"ripencc"}
@@ -1750,4 +1749,4 @@
 {"cidr":"223.155.16.0/24","sblid":"SBL656595","rir":"apnic"}
 {"cidr":"223.169.0.0/16","sblid":"SBL208009","rir":"apnic"}
 {"cidr":"223.254.0.0/16","sblid":"SBL212803","rir":"apnic"}
-{"type":"metadata","timestamp":1797422204,"size":106872,"records":1752,"copyright":"(c) 2026 The Spamhaus Project SLU","terms":"https://www.spamhaus.org/drop/terms/"}
+{"type":"metadata","timestamp":1797434804,"size":106796,"records":1751,"copyright":"(c) 2026 The Spamhaus Project SLU","terms":"https://www.spamhaus.org/drop/terms/"}
