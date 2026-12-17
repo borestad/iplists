@@ -83,6 +83,12 @@
   "network_border_group": "us-south-1"
 }
 {
+  "ip_prefix": "15.248.192.7/32",
+  "region": "us-south-1",
+  "service": "AMAZON",
+  "network_border_group": "us-south-1"
+}
+{
   "ip_prefix": "52.93.127.163/32",
   "region": "us-east-1",
   "service": "AMAZON",
@@ -3515,6 +3521,12 @@
   "network_border_group": "us-east-2"
 }
 {
+  "ip_prefix": "15.248.192.8/32",
+  "region": "us-south-1",
+  "service": "AMAZON",
+  "network_border_group": "us-south-1"
+}
+{
   "ip_prefix": "52.93.127.182/32",
   "region": "us-east-1",
   "service": "AMAZON",
@@ -5103,6 +5115,12 @@
   "region": "us-east-1",
   "service": "AMAZON",
   "network_border_group": "us-east-1-dfw-1"
+}
+{
+  "ip_prefix": "15.248.192.6/32",
+  "region": "us-south-1",
+  "service": "AMAZON",
+  "network_border_group": "us-south-1"
 }
 {
   "ip_prefix": "16.15.100.0/22",
@@ -10365,6 +10383,12 @@
   "region": "us-east-2",
   "service": "AMAZON",
   "network_border_group": "us-east-2"
+}
+{
+  "ip_prefix": "15.248.192.9/32",
+  "region": "us-south-1",
+  "service": "AMAZON",
+  "network_border_group": "us-south-1"
 }
 {
   "ip_prefix": "52.93.91.109/32",
