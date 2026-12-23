@@ -1,6 +1,6 @@
 {
-  "syncToken": "1797948425",
-  "createDate": "2026-12-22-14-07-05",
+  "syncToken": "1797976025",
+  "createDate": "2026-12-22-21-47-05",
   "prefixes": [
     {
       "ip_prefix": "3.4.12.4/32",
@@ -62842,6 +62842,12 @@
     },
     {
       "ip_prefix": "32.202.234.0/23",
+      "region": "us-east-1",
+      "service": "EFS",
+      "network_border_group": "us-east-1"
+    },
+    {
+      "ip_prefix": "32.203.38.0/23",
       "region": "us-east-1",
       "service": "EFS",
       "network_border_group": "us-east-1"

@@ -21161,6 +21161,12 @@
   "network_border_group": "us-east-1"
 }
 {
+  "ip_prefix": "32.203.38.0/23",
+  "region": "us-east-1",
+  "service": "EFS",
+  "network_border_group": "us-east-1"
+}
+{
   "ip_prefix": "13.185.168.0/23",
   "region": "us-east-2",
   "service": "EFS",
